@@ -167,6 +167,10 @@ Access them in code via `import.meta.env.VITE_API_URL`.
 
 ---
 
+RENDER DEPLOYMENT:
+
+https://react-xd-assignment.onrender.com/screen1
+
 ## License
 
 MIT
