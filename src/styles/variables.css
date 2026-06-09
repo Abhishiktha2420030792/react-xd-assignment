@@ -1,0 +1,101 @@
+:root {
+  /* Brand Colors */
+  --color-primary: #6C63FF;
+  --color-primary-dark: #5A52E0;
+  --color-primary-light: #8B84FF;
+  --color-primary-muted: rgba(108, 99, 255, 0.12);
+
+  --color-accent: #00D4AA;
+  --color-accent-dark: #00B894;
+  --color-accent-muted: rgba(0, 212, 170, 0.12);
+
+  --color-danger: #FF6B6B;
+  --color-danger-muted: rgba(255, 107, 107, 0.12);
+
+  --color-warning: #FFA94D;
+  --color-warning-muted: rgba(255, 169, 77, 0.12);
+
+  /* Neutrals */
+  --color-bg: #0F0F1A;
+  --color-bg-card: #1A1A2E;
+  --color-bg-elevated: #22223A;
+  --color-bg-input: #1E1E32;
+
+  --color-surface: #252540;
+  --color-surface-hover: #2D2D50;
+
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-border-strong: rgba(255, 255, 255, 0.15);
+
+  /* Text */
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: rgba(255, 255, 255, 0.6);
+  --color-text-muted: rgba(255, 255, 255, 0.35);
+
+  /* Gradients */
+  --gradient-primary: linear-gradient(135deg, #6C63FF 0%, #9B59FF 100%);
+  --gradient-accent: linear-gradient(135deg, #00D4AA 0%, #00B4D8 100%);
+  --gradient-card: linear-gradient(135deg, #1A1A2E 0%, #16213E 100%);
+  --gradient-hero: linear-gradient(160deg, #1a1a3e 0%, #0f0f1a 60%);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Spacing */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 32px;
+  --space-2xl: 48px;
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-elevated: 0 8px 40px rgba(0, 0, 0, 0.5);
+  --shadow-primary: 0 8px 24px rgba(108, 99, 255, 0.35);
+  --shadow-accent: 0 8px 24px rgba(0, 212, 170, 0.25);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Mobile Frame */
+  --frame-width: 390px;
+  --frame-height: 844px;
+  --frame-border-radius: 48px;
+  /* Compatibility tokens for Home.css */
+
+--sp-1: 4px;
+--sp-2: 8px;
+--sp-3: 12px;
+--sp-4: 16px;
+--sp-5: 24px;
+--sp-6: 32px;
+
+--text-xs: 12px;
+--text-sm: 14px;
+--text-base: 16px;
+--text-md: 18px;
+--text-lg: 24px;
+--text-2xl: 32px;
+
+--duration-fast: 150ms;
+
+--ease-out: ease-out;
+
+--color-sky: #57C8FF;
+--color-coral: #FF6B6B;
+
+--color-sky-dim: rgba(87, 200, 255, 0.12);
+--color-coral-dim: rgba(255, 107, 107, 0.12);
+--color-accent-dim: rgba(0, 212, 170, 0.12);
+}
